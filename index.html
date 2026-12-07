@@ -1,0 +1,724 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hardik Mohite | Cybersecurity Developer</title>
+
+<meta name="description" content="Hardik Mohite - Cybersecurity Developer, B.Tech Cyber Security student, and technology enthusiast.">
+
+<style>
+:root {
+    --bg: #080f1c;
+    --card: #101c2d;
+    --cyan: #00d9ff;
+    --text: #e8f1fc;
+    --muted: #9aabc0;
+    --border: #1b3045;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(8,15,28,.95);
+    backdrop-filter: blur(12px);
+    z-index: 100;
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--cyan);
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: var(--text);
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--cyan);
+}
+
+/* COMMON SECTIONS */
+
+section {
+    padding: 100px 10%;
+}
+
+.section-title {
+    font-size: 34px;
+    margin-bottom: 35px;
+}
+
+.section-title span {
+    color: var(--cyan);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    right: 5%;
+    top: 25%;
+    background: var(--cyan);
+    opacity: .07;
+    filter: blur(120px);
+    border-radius: 50%;
+}
+
+.hero-content {
+    max-width: 800px;
+    position: relative;
+}
+
+.tag {
+    color: var(--cyan);
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: clamp(40px, 6vw, 72px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+h1 span {
+    color: var(--cyan);
+}
+
+.hero h2 {
+    font-size: 23px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: var(--muted);
+    max-width: 650px;
+    font-size: 17px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 25px;
+    background: var(--cyan);
+    color: #06111c;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px #00d9ff40;
+}
+
+.outline {
+    background: transparent;
+    border: 1px solid var(--cyan);
+    color: var(--cyan);
+    margin-left: 12px;
+}
+
+/* ABOUT */
+
+.about-text {
+    color: var(--muted);
+    max-width: 900px;
+    font-size: 16px;
+}
+
+.about-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.detail {
+    padding: 20px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.detail h3 {
+    color: var(--cyan);
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.detail p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* CARDS */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--card);
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: var(--cyan);
+    box-shadow: 0 10px 30px #00d9ff0d;
+}
+
+.card h3 {
+    color: var(--cyan);
+    margin-bottom: 12px;
+}
+
+.card p,
+.card li {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* SKILLS */
+
+.skill {
+    display: inline-block;
+    padding: 8px 14px;
+    margin: 6px 3px;
+    background: #102b3c;
+    border: 1px solid #14516a;
+    border-radius: 5px;
+    color: var(--cyan);
+    font-size: 13px;
+}
+
+/* PROJECTS */
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 245px;
+}
+
+.project-card p {
+    flex: 1;
+}
+
+.project-link {
+    color: var(--cyan);
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
+
+/* CERTIFICATIONS */
+
+.cert-card {
+    border-left: 3px solid var(--cyan);
+}
+
+/* CONTACT */
+
+.contact-box {
+    background: var(--card);
+    padding: 35px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+
+.contact-box h3 {
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.contact-box p {
+    color: var(--muted);
+    margin: 15px 0;
+    overflow-wrap: anywhere;
+}
+
+.contact-box a {
+    color: var(--cyan);
+    text-decoration: none;
+}
+
+.contact-box a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    font-size: 14px;
+}
+
+/* ANIMATION */
+
+.reveal {
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width: 700px) {
+
+    header {
+        padding: 15px 5%;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 100px 7%;
+    }
+
+    .hero {
+        min-height: 90vh;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .outline {
+        margin-left: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+    <div class="logo">HM.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+    <div class="hero-content reveal">
+
+        <div class="tag">
+            CYBERSECURITY • DEVELOPMENT • INNOVATION
+        </div>
+
+        <h1>
+            Hi, I'm <span>Hardik Mohite</span>
+        </h1>
+
+        <h2>
+            Cybersecurity Developer & Technology Enthusiast
+        </h2>
+
+        <p>
+            B.Tech Cyber Security student passionate about
+            developing security-focused applications, exploring
+            emerging technologies, and building solutions that
+            make the digital world safer.
+        </p>
+
+        <a href="#projects" class="btn">
+            Explore My Work
+        </a>
+
+        <a href="#contact" class="btn outline">
+            Contact Me
+        </a>
+
+    </div>
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <h2 class="section-title">
+        About <span>Me</span>
+    </h2>
+
+    <p class="about-text">
+        I am Hardik Mohite, a B.Tech Cyber Security student at
+        Shah & Anchor Kutchhi Engineering College, Mumbai.
+
+        My interests include cybersecurity, network security,
+        ethical hacking, software development and security automation.
+
+        I enjoy transforming technical ideas into practical
+        applications. My goal is to develop innovative cybersecurity
+        solutions that address real-world digital threats.
+    </p>
+
+    <div class="about-details">
+
+        <div class="detail">
+            <h3>Education</h3>
+            <p>B.Tech in Cyber Security</p>
+        </div>
+
+        <div class="detail">
+            <h3>College</h3>
+            <p>SAKEC, Mumbai</p>
+        </div>
+
+        <div class="detail">
+            <h3>Primary Interest</h3>
+            <p>Cybersecurity & Development</p>
+        </div>
+
+        <div class="detail">
+            <h3>Location</h3>
+            <p>Mumbai, India</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <h2 class="section-title">
+        Technical <span>Skills</span>
+    </h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Programming</h3>
+
+            <span class="skill">Python</span>
+            <span class="skill">Java</span>
+            <span class="skill">C</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">TypeScript</span>
+        </div>
+
+        <div class="card">
+            <h3>Cybersecurity</h3>
+
+            <span class="skill">Ethical Hacking</span>
+            <span class="skill">Network Security</span>
+            <span class="skill">Nmap</span>
+            <span class="skill">Wireshark</span>
+            <span class="skill">Kali Linux</span>
+            <span class="skill">Tcpdump</span>
+        </div>
+
+        <div class="card">
+            <h3>Development</h3>
+
+            <span class="skill">React</span>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">FastAPI</span>
+            <span class="skill">Flask</span>
+            <span class="skill">Tailwind CSS</span>
+        </div>
+
+        <div class="card">
+            <h3>Tools & Technologies</h3>
+
+            <span class="skill">GitHub</span>
+            <span class="skill">Docker</span>
+            <span class="skill">GNS3</span>
+            <span class="skill">PostgreSQL</span>
+            <span class="skill">Linux</span>
+            <span class="skill">Vite</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <h2 class="section-title">
+        Featured <span>Projects</span>
+    </h2>
+
+    <div class="grid">
+
+        <div class="card project-card">
+
+            <h3>MailIntel</h3>
+
+            <p>
+                Email Threat Detection, Geolocation and Forensic
+                Intelligence Platform. Combines email analysis,
+                Mail DNA fingerprinting, threat intelligence and
+                campaign investigation.
+            </p>
+
+            <a href="https://github.com/HardikMohite"
+               target="_blank"
+               class="project-link">
+                Explore GitHub →
+            </a>
+
+        </div>
+
+
+        <div class="card project-card">
+
+            <h3>PhishVerse</h3>
+
+            <p>
+                Gamified phishing awareness training platform
+                featuring interactive learning vaults, phishing
+                simulations, vishing and management dashboards.
+            </p>
+
+            <a href="https://phish-verse.vercel.app/"
+               target="_blank"
+               class="project-link">
+                Visit Live Project →
+            </a>
+
+        </div>
+
+
+        <div class="card project-card">
+
+            <h3>Network Topology Simulation</h3>
+
+            <p>
+                Designed and simulated network topologies using
+                GNS3, implementing static routing and dynamic
+                routing protocols including RIP, OSPF and EIGRP.
+            </p>
+
+            <a href="https://github.com/HardikMohite"
+               target="_blank"
+               class="project-link">
+                Explore GitHub →
+            </a>
+
+        </div>
+
+
+        <div class="card project-card">
+
+            <h3>SecurePass AI</h3>
+
+            <p>
+                Password strength and policy analysis concept
+                designed to help users understand password
+                security and improve authentication practices.
+            </p>
+
+            <a href="https://github.com/HardikMohite"
+               target="_blank"
+               class="project-link">
+                Explore GitHub →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CERTIFICATIONS -->
+
+<section id="certifications">
+
+    <h2 class="section-title">
+        Certifications & <span>Learning</span>
+    </h2>
+
+    <div class="grid">
+
+        <div class="card cert-card">
+            <h3>Fortinet FCA</h3>
+            <p>
+                Fortinet Certified Fundamentals in Cybersecurity.
+            </p>
+        </div>
+
+        <div class="card cert-card">
+            <h3>Fortinet FCF</h3>
+            <p>
+                Fortinet Certified Fundamentals in Cybersecurity.
+            </p>
+        </div>
+
+        <div class="card cert-card">
+            <h3>NPTEL</h3>
+            <p>
+                Operating Systems coursework.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <h2 class="section-title">
+        Get In <span>Touch</span>
+    </h2>
+
+    <div class="contact-box">
+
+        <h3>Let's Connect</h3>
+
+        <p>
+            Interested in cybersecurity, collaboration,
+            technology or innovative projects?
+            Feel free to connect with me.
+        </p>
+
+        <p>
+            <strong>Email:</strong>
+            <a href="mailto:hardik.mohite01@gmail.com">
+                hardik.mohite01@gmail.com
+            </a>
+        </p>
+
+        <p>
+            <strong>GitHub:</strong>
+            <a href="https://github.com/HardikMohite"
+               target="_blank">
+                github.com/HardikMohite
+            </a>
+        </p>
+
+        <p>
+            <strong>LinkedIn:</strong>
+            <a href="https://www.linkedin.com/in/hardik-mohite-06aa0a32b/"
+               target="_blank">
+                linkedin.com/in/hardik-mohite
+            </a>
+        </p>
+
+        <a href="mailto:hardik.mohite01@gmail.com"
+           class="btn">
+            Send Me an Email
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+    <p>
+        © 2026 Hardik Mohite | Designed & Developed with passion.
+    </p>
+</footer>
+
+</body>
+</html>
